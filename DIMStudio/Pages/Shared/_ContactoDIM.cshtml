@@ -1,0 +1,67 @@
+﻿<section id="contacto" class="contacto-dim py-10">
+    <div class="container">
+        <h2 class="section-title">Hablemos de tu proyecto</h2>
+
+        <div class="contacto-form-card">
+            <form method="post" asp-page="/Contacto" class="contacto-form">
+                <p class="contacto-help">
+                    Cuéntame brevemente qué haces, qué problema quieres resolver y qué te gustaría lograr
+                    con tecnología. A partir de eso, puedo proponerte una solución.
+                </p>
+
+                <div class="contacto-row">
+                    <div class="contacto-field">
+                        <label class="contacto-label" for="nombre">Nombre completo</label>
+                        <input id="nombre"
+                               name="Nombre"
+                               type="text"
+                               class="contacto-input"
+                               placeholder="Tu nombre"
+                               required />
+                    </div>
+
+                    <div class="contacto-field">
+                        <label class="contacto-label" for="email">Correo</label>
+                        <input id="email"
+                               name="Email"
+                               type="email"
+                               class="contacto-input"
+                               placeholder="tucorreo@ejemplo.com"
+                               required />
+                    </div>
+                </div>
+
+                <!-- Quitamos 'Tipo de proyecto' -->
+
+                <div class="contacto-field">
+                    <label class="contacto-label" for="mensaje">Cuéntame un poco de tu proyecto</label>
+                    <textarea id="mensaje"
+                              name="Mensaje"
+                              rows="5"
+                              class="contacto-textarea"
+                              placeholder="Por ejemplo: qué hace tu negocio, qué problema quieres resolver, qué te gustaría lograr..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="btn-contacto-primary">
+                    Enviar mensaje
+                </button>
+
+                <div class="contacto-divider">
+                    <span>o si prefieres</span>
+                </div>
+
+                <a href="https://wa.me/51973455615?text=Hola%20Diego%2C%20me%20gustar%C3%ADa%20hablar%20sobre%20un%20proyecto."
+                   target="_blank"
+                   class="btn-contacto-whatsapp">
+                    <img src="~/img/WhatsApp.png" alt="WhatsApp" class="whatsapp-icon" />
+                    Enviar mensaje por WhatsApp
+                </a>
+
+                <p class="contacto-note">
+                    Podemos coordinar una reunión virtual corta para conocer tu caso y ver si soy una buena opción para tu proyecto.
+                </p>
+            </form>
+        </div>
+    </div>
+</section>
